@@ -6,11 +6,17 @@
 
 *M.Sc. Economics Candidate at **Indian Institute of Technology (IIT) Kanpur***
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/rek-sajol-0011rek)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sajolm26@iitk.ac.in)
-[![Institution](https://img.shields.io/badge/IIT%20Kanpur-003366?style=for-the-badge&logo=academia&logoColor=white)](https://www.iitk.ac.in/eco/)
-
-<br/>
+<p>
+  <a href="https://www.linkedin.com/in/rek-sajol-0011rek">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sajolm26@iitk.ac.in">
+    <img src="https://img.shields.io/badge/Email-sajolm26%40iitk.ac.in-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.iitk.ac.in/eco/">
+    <img src="https://img.shields.io/badge/IIT%20Kanpur-003366?style=for-the-badge&logo=academia&logoColor=white" alt="IIT Kanpur" />
+  </a>
+</p>
 
 > *"Mathematics is the art of giving the same name to different things."* — **Henri Poincaré**
 
